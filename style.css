@@ -1,0 +1,24 @@
+/* Soft Morning palette (mirrors design-tokens.json in the app repo). */
+:root {
+  --paper: #FAF6F2;
+  --ink: #2A2230;
+  --ink-soft: #6E6470;
+  --kick-deep: #B23A47;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #121019; --ink: #F3EEF4; --ink-soft: #A79FB0; --kick-deep: #FF9AA3; }
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 80px; }
+h1 { font: 800 34px/1.2 ui-rounded, -apple-system, system-ui, sans-serif; margin: 4px 0 8px; }
+h2 { font: 700 20px/1.3 ui-rounded, -apple-system, system-ui, sans-serif; margin: 32px 0 6px; }
+h3 { font-size: 17px; margin: 20px 0 4px; }
+.eyebrow { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); }
+.eyebrow a { color: inherit; text-decoration: none; }
+.meta { color: var(--ink-soft); margin-top: 0; }
+a { color: var(--kick-deep); }
